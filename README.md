@@ -4,10 +4,10 @@ YATA 是一个端到端的 AI 旅行规划产品：前端提供聊天式旅行�
 
 ## Role Allocation
 
-- 前端 - 刘俊琦
-- 数据搜集 + RAG - 张曦文， 黄禄凯
-- LLM + Evaluation - 黄兰婷， 郭萱
-- 后端 - 王文翰
+- 前端 - Kiro Liu
+- 数据搜集 + RAG - XiWen Zhang， LuKai Huang
+- LLM + Evaluation - Lanting Huang， Xuan Guo
+- 后端 - Eden Wang 
 
 ## Repository Structure
 
